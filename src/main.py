@@ -1,0 +1,7 @@
+print("====================================")
+print(" Stirling Judo Match Logger")
+print(" Version 0.1 Alpha")
+print("====================================")
+print()
+print("Welcome!")
+print("Let's build something awesome.")
