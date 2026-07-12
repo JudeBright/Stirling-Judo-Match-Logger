@@ -1,0 +1,10 @@
+WINDOW_TITLE = "Stirling Judo Match Logger"
+WINDOW_SIZE = "800x500"
+BACKGROUND = "#f5f5f5"
+STIRLING_GREEN = "#006938"
+BUTTON_FONT = ("FS Maja", 14, "bold")
+TITLE_FONT = ("Arial", 24, "bold")
+SUBTITLE_FONT = ("Arial", 14)
+VERSION_FONT = ("Arial", 10)
+STATUS_FONT = ("Arial", 12)
+BUTTON_WIDTH = 25
